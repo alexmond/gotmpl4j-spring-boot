@@ -13,6 +13,7 @@ Versions **track the Spring Boot release** this project builds against, as
 ### Changed
 - Spring Boot **4.1.3 → 4.1.4** (patch bump within the 4.1 line).
 - Brings Tomcat 11.0.30, which fixes the critical Tomcat advisories (fixed in 11.0.29).
+- gotmpl4j **1.4.0 → 1.4.1**: Bouncy Castle 1.87, which fixes the advisories open against earlier versions.
 
 ## [4.1.3.1] - 2026-11-25
 
