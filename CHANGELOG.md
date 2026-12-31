@@ -8,6 +8,8 @@ Versions **track the Spring Boot release** this project builds against, as
 
 ## [Unreleased]
 
+## [4.1.4.1] - 2026-12-31
+
 ### Changed
 - Spring Boot **4.1.3 → 4.1.4** (patch bump within the 4.1 line).
 - Brings Tomcat 11.0.30, which fixes the critical Tomcat advisories (fixed in 11.0.29).
